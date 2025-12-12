@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TIENDA DE PELUCHES</title> 
+  <link rel="stylesheet" href="style/style.css">
+</head>
+<body>
+  <header class="header" id="inicio">
+    <div class="menu container">
+      <a href="#inicio" class="logo">
+        <img src="src/img/g.jpg" alt="Logo de la tienda" class="logo-img">
+      </a>
+
+      <div class="buscador">
+        <input type="text" id="buscar-producto" placeholder="Buscar productos...">
+      </div>
+
+      <input type="checkbox" id="menu">
+      <label for="menu">
+        <img src="lineas-de-menu.png" class="menu-icono" alt="menu">
+      </label>
+
+      <nav class="navbar">
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#productos">Productos</a></li>
+          <li><a href="#contactos">Contactos</a></li>
+        </ul>
+      </nav>
+
+      <ul>
+        <li class="submenu">
+          <img id="img-carrito" src="src/img/car.svg" alt="carrito">
+          <span id="contador-carrito">0</span> 
+          <div id="carrito">
+            <table id="lista-carrito">
+              <thead>
+                <tr>
+                  <th>Imagen</th>
+                  <th>Precio</th>
+                  <th>Nombre</th>
+                </tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+            <a href="#" id="vaciar-carrito" class="btn-3">Vaciar Carrito</a>
+            <a id="total-pagar">Total A Pagar : $0</a>
+          </div>
+        </li>
+      </ul>
+    </div>
+
+    <div class="header-content container">
+      <div class="header-txt">
+        <span>BIENVENIDOS A NUESTRA TIENDA</span>
+        <h1>Ofertas especiales</h1>
+        <p>🧸 En nuestra tienda encontrarás peluches suaves y adorables, perfectos para regalar, abrazar y llenar de ternura cada rincón de tu vida.</p>
+        <div class="butons">
+          <a href="#servicios" class="btn-1">información</a>
+          <a href="#productos" class="btn-1">leer más</a>
+        </div>
+      </div>
+      <div class="header-imag">
+        <img src="src/img/fondo.jpg" alt="">
+      </div>
+    </div>
+  </header>
+
+  <section class="oferts container" id="servicios">
+    <div class="ofert-1 b1">
+      <div class="ofert-txt">
+        <h3>🍯¡Perfecto para ocasiones especiales! Envoltorio bonito y dedicatoria incluida.</h3>
+        <a href="#">leer más</a>
+      </div>
+      <div class="ofert-img">
+        <img src="src/img/winy_2.jpg" alt="">
+      </div>
+    </div>
+
+    <div class="ofert-1 b2">
+      <div class="ofert-txt">
+        <h3>💖Agrega nombres, mensajes o accesorios a tu peluche favorito.</h3>
+        <a href="#">leer más</a>
+      </div>
+      <div class="ofert-img">
+        <img src="src/img/panda_fondo.jpg" alt="">
+      </div>
+    </div>
+
+    <div class="ofert-1 b3">
+      <div class="ofert-txt">
+        <h3>💤 Ideal para dormir con una sonrisa</h3>
+        <a href="#">leer más</a>
+      </div>
+      <div class="ofert-img">
+        <img src="src/img/fondp_oso.jpg" alt="">
+      </div>
+    </div>
+  </section>
+
+  <main class="products container" id="productos">
+    <h2>PRODUCTOS</h2>
+    <div class="box-container" id="lista-1">
+      <div class="box" id="producto-1">
+    <img src="src/img/chocolate_1.jpg" alt="">
+    <div class="product-txt">
+        <h3 class="nombre-producto">Osito Dormilón</h3>
+        <p>calidad premium</p>
+        <p class="precio">$30</p>
+        <a href="#" class="agregar-carrito btn-3" data-id="1">Agregar al carrito</a>
+    </div>
+</div>
+     <div class="box" id="producto-2">
+        <img src="src/img/chocolate_2.jpg" alt="">
+        <div class="product-txt">
+            <h3 class="nombre-producto">Osito  de amor </h3>
+            <p>calidad premium</p>
+            <p class="precio">$40</p>
+            <a href="#" class="agregar-carrito btn-3" data-id="2">Agregar al carrito</a>
+        </div>
+    </div>
+
+    <div class="box" id="producto-3">
+        <img src="src/img/chocolate_3.jpg" alt="">
+        <div class="product-txt">
+            <h3 class ="nombre-producto">Osito kety</h3>
+            <p>calidad premium</p>
+            <p class="precio">$25</p>
+            <a href="#" class="agregar-carrito btn-3" data-id="3">Agregar al carrito</a>
+        </div>
+    </div>
+
+    <div class="box" id="producto-4">
+        <img src="src/img/chocolate_4.jpg" alt="">
+        <div class="product-txt">
+            <h3 class ="nombre-producto">Osito de chocolate</h3>
+            <p>calidad premium</p>
+            <p class="precio">$30</p>
+            <a href="#" class="agregar-carrito btn-3" data-id="4">Agregar al carrito</a>
+        </div>
+    </div>
+
+        <div class="box" id="producto-5">
+        <img src="src/img/chocolate_5.webp" alt="">
+        <div class="product-txt">
+            <h3 class="nombre-producto">Osito de acompañante</h3>
+            <p>calidad premium</p>
+            <p class="precio">$39</p>
+            <a href="#" class="agregar-carrito btn-3" data-id="5">Agregar al carrito</a>
+        </div>
+    </div>
+
+    <div class="box" id="producto-6">
+        <img src="src/img/chocolate_6.jpeg" alt="">
+        <div class="product-txt">
+            <h3 class="nombre-producto">Osito de amor</h3>
+            <p>calidad premium</p>
+            <p class="precio">$45</p>
+            <a href="#" class="agregar-carrito btn-3" data-id="6">Agregar al carrito</a>
+        </div>
+    </div>
+
+    <div class="box" id="producto-7">
+        <img src="src/img/chocolate_7.webp" alt="">
+        <div class="product-txt">
+            <h3 class="nombre-producto">Osito  de amor</h3>
+            <p>calidad premium</p>
+            <p class="precio">$60</p>
+            <a href="#" class="agregar-carrito btn-3" data-id="7">Agregar al carrito</a>
+        </div>
+    </div>
+
+    <div class="box" id="producto-8">
+        <img src="src/img/chocolate_8.jpg" alt="">
+        <div class="product-txt">
+            <h3 class="nombre-producto">Osito panda</h3>
+            <p>calidad premium</p>
+            <p class="precio">$50</p>
+            <a href="#" class="agregar-carrito btn-3" data-id="8">Agregar al carrito</a>
+        </div>
+    </div>
+
+    <div class="box" id="producto-9">
+        <img src="src/img/chocolate_9.jpeg" alt="">
+        <div class="product-txt">
+            <h3 class="nombre-producto">Stitch</h3>>
+            <p>calidad premium</p>
+            <p class="precio">$52</p>
+            <a href="#" class="agregar-carrito btn-3" data-id="9">Agregar al carrito</a>
+        </div>
+    </div>
+
+    
+    <div class="box" id="producto-10">
+        <img src="src/img/chocolate_10.webp" alt="">
+        <div class="product-txt">
+            <h3 class="nombre-producto">Stitch angel</h3>
+            <p>calidad premium</p>
+            <p class="precio">$58</p>
+            <a href="#" class="agregar-carrito btn-3" data-id="10">Agregar al carrito</a>
+        </div>
+    </div> 
+
+    
+    <div class="box" id="producto-11">
+        <img src="src/img/chocolate_11.webp" alt="">
+        <div class="product-txt">
+            <h3 class="nombre-producto">Winnie Pooh</h3>
+            <p>calidad premium</p>
+            <p class="precio">$50</p>
+            <a href="#" class="agregar-carrito btn-3" data-id="11">Agregar al carrito</a>
+        </div>
+    </div>
+
+    <div class="box" id="producto-12">
+        <img src="src/img/chocolate_12.jpeg" alt="">
+        <div class="product-txt">
+            <h3 class="nombre-producto">Amor en una Caja</h3>
+            <p>calidad premium</p>
+            <p class="precio">$40</p>
+            <a href="#" class="agregar-carrito btn-3" data-id="12">Agregar al carrito</a>
+        </div>
+    </div>
+
+    </div>
+    <div class="btn-2" id="load-more">Cargar Más</div>
+  </main>
+
+  <section class="testimonial container">
+    <span>TESTIMONIALES</span>
+    <h2>Qué opinan nuestros clientes</h2>
+    <div class="testimonial_content">
+      <div class="testimonial_1">
+        <p>⭐⭐⭐⭐⭐ “¡Los peluches son más lindos en persona!”</p>
+        <p>⭐⭐⭐⭐⭐ “Atención rápida, buena presentación.”</p>
+        <p>⭐⭐⭐⭐⭐ “Un regalo perfecto.”</p>
+        <h4>GRACIAS POR BUENAS MOTIVACIONES</h4>
+      </div>
+      <div class="testimonial_1">
+        <p>⭐⭐⭐⭐⭐ “¡Todos son adorables!”</p>
+        <p>⭐⭐⭐⭐⭐ “Excelente experiencia de compra.”</p>
+        <p>⭐⭐⭐⭐⭐ “Hermosos diseños y súper suaves.”</p>
+        <h4>GRACIAS POR COMENTARIOS MOTIVADORES</h4>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer" id="contactos">
+    <div class="footer_content container">
+      <div class="link">
+        <h3>Sobre Nosotros</h3>
+        <p>Somos una tienda especializada en peluches suaves, adorables y de alta calidad. ¡Llevamos ternura a cada rincón!</p>
+      </div>
+      <div class="link">
+        <h3>Atención al Cliente</h3>
+        <ul>
+          <li><a href="#">Preguntas frecuentes</a></li>
+          <li><a href="#">Política de devolución</a></li>
+          <li><a href="#">Envíos y entregas</a></li>
+          <li><a href="#">Términos y condiciones</a></li>
+        </ul>
+      </div>
+      <div class="link">
+        <h3>Contacto</h3>
+        <ul>
+          <li>📞 936973246</li>
+          <li>📧 delgadillo.doris05@gmail.com</li>
+          <li>📍 Acobamba, Perú</li>
+        </ul>
+      </div>
+      <div class="link">
+        <h3>Síguenos</h3>
+        <ul>
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">Facebook</a></li>
+          <li><a href="#">TikTok</a></li>
+          <li><a href="#">YouTube</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script src="code/script.js"></script>
+</body>
+</html>
